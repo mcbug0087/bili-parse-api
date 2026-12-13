@@ -13,10 +13,11 @@ api.xingzhige.com快停了，于是复刻了个相似功能的B站解析API
 直接部署
 Apache一般DirectoryIndex即可
 Nginx加一条
-``
+`
 location /API/b_parse/ {
     try_files $uri $uri/ /API/b_parse/index.php?$query_string;
 }
+`
 如果被B站封控，填上Cookies大概率能解决
 
 ### Cloudflare Workers
