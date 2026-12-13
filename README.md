@@ -23,7 +23,9 @@ location /API/b_parse/ {
 ### Cloudflare Workers
 
 ⚠️Cloudflare的出口IP可能会被判定**高风险**，增加412概率
-复制index.js粘贴到Workers了吗即可
+
+复制index.js粘贴到Workers即可
+
 或
 `
 cd /workspace/bili-parse-api/worker
