@@ -11,8 +11,11 @@ api.xingzhige.com快停了，于是复刻了个相似功能的B站解析API
 ### PHP方式
 
 直接部署
+
 Apache一般DirectoryIndex即可
+
 Nginx加一条
+
 `
 location /API/b_parse/ {
     try_files $uri $uri/ /API/b_parse/index.php?$query_string;
@@ -27,15 +30,18 @@ location /API/b_parse/ {
 复制index.js粘贴到Workers即可
 
 或
+
 `
 cd /workspace/bili-parse-api/worker
 npx wrangler deploy
 `
 
 可选，但建议：降低 412 概率
+
 `
 npx wrangler secret put BILI_COOKIE
 `
-
+`
+# 使用以下来测试
 curl 'https://your_domain/?url=Shared_URL'
 `
