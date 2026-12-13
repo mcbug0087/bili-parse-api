@@ -24,12 +24,15 @@ location /API/b_parse/ {
 ⚠️Cloudflare的出口IP可能会被判定**高风险**，增加412概率
 复制index.js粘贴到Workers了吗即可
 或
-``
+`
 cd /workspace/bili-parse-api/worker
 npx wrangler deploy
+`
 
-# 可选，但建议：降低 412 概率
+可选，但建议：降低 412 概率
+`
 npx wrangler secret put BILI_COOKIE
-# 粘贴：SESSDATA=xxx; bili_jct=xxx; buvid3=xxx
+`
 
-curl 'https://你的域名/?url=https%3A%2F%2Fwww.bilibili.com%2Fvideo%2FBV1GJ411x7h7'
+curl 'https://your_domain/?url=Shared_URL'
+`
