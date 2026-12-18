@@ -43,7 +43,8 @@ npx wrangler deploy
 `
 npx wrangler secret put BILI_COOKIE
 `
-`
+
 # 使用以下来测试
+`
 curl 'https://your_domain/?url=Shared_URL'
 `
